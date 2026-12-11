@@ -35,6 +35,7 @@ major-cinema-fullstack/
 │  ├─ catalog.js        ข้อมูลหนัง สาขา ราคา (ใช้คำนวณราคาฝั่งเซิร์ฟเวอร์)
 │  └─ env.js            อ่านค่าจากไฟล์ .env
 ├─ data/                ← ไฟล์ฐานข้อมูล cinema.db (สร้างเองอัตโนมัติ)
+├─ database/            ← schema.sql (โครงสร้างตาราง + ตัวอย่างคำสั่ง SQL) และ ER Diagram
 ├─ tests/api.test.js    ← ชุดทดสอบ API
 ├─ api.http             ← ตัวอย่างเรียก API ใน VS Code (ส่วนขยาย REST Client)
 └─ .env.example         ← ตัวอย่างการตั้งค่า
@@ -56,6 +57,10 @@ major-cinema-fullstack/
 
 ฟีเจอร์ที่ยังเก็บในเบราว์เซอร์ (localStorage): สมาชิก M Pass / M Gen, คูปองจากโฆษณา, หนังที่ชอบ,
 นักแสดงที่ติดตาม, ประวัติการทำรายการ และภาษา — เซิร์ฟเวอร์ยอมรับส่วนลดจากระบบเหล่านี้ได้ไม่เกินราคาเต็ม
+
+## ฐานข้อมูล (SQL)
+
+ดูโครงสร้างตาราง ER Diagram และตัวอย่างคำสั่ง SQL ได้ที่ [database/README.md](database/README.md) และ [database/schema.sql](database/schema.sql)
 
 ## REST API
 
