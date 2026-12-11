@@ -1,0 +1,18 @@
+{
+  "name": "major-cinema-fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Major Cinema booking site — front-end + Express/SQLite back-end",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

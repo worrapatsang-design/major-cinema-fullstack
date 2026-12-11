@@ -1,0 +1,14 @@
+# Render Blueprint — ตั้งค่าการ deploy อัตโนมัติ (Render อ่านไฟล์นี้เอง)
+services:
+  - type: web
+    name: major-cinema
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: TICKET_SECRET
+        generateValue: true   # Render สุ่มความลับสำหรับลงลายเซ็น QR ให้
+      - key: NODE_VERSION
+        value: "22"

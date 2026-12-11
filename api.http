@@ -1,0 +1,34 @@
+### ทดสอบ API ได้ใน VS Code (ติดตั้งส่วนขยาย REST Client แล้วกด "Send Request")
+@host = http://localhost:3000/api
+
+GET {{host}}/health
+
+### สมัครสมาชิก (cookie จะถูกเก็บอัตโนมัติ)
+POST {{host}}/auth/register
+Content-Type: application/json
+
+{ "email": "demo@test.local", "name": "Demo", "password": "demo1234" }
+
+### เข้าสู่ระบบ
+POST {{host}}/auth/login
+Content-Type: application/json
+
+{ "email": "demo@test.local", "password": "demo1234" }
+
+### ผู้ใช้ปัจจุบัน
+GET {{host}}/auth/me
+
+### ดูสถานะที่นั่งของรอบฉาย
+POST {{host}}/seats/query
+Content-Type: application/json
+
+{ "seeds": ["ramayana-b1-day-0-20:00"] }
+
+### สต็อกอาหารทุกสาขา (วันนี้)
+GET {{host}}/stock
+
+### ตั๋วของฉัน
+GET {{host}}/tickets/mine
+
+### รีวิวทั้งหมด
+GET {{host}}/reviews
